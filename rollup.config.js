@@ -25,6 +25,7 @@ function getPlugins({ isBrowser = false, isMin = false, isDeclaration = false })
         typescript({
             tsconfig: 'tsconfig.json',
             module: 'esnext',
+            moduleResolution: 'bundler',
             target: 'es2019', // node >= 12
             esModuleInterop: true,
             allowSyntheticDefaultImports: true,

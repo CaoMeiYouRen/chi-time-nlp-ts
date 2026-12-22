@@ -1,6 +1,7 @@
 {
     "compilerOptions": {
-        "module": "commonjs", //指定生成哪个模块系统代码
+        "module": "node16", //指定生成哪个模块系统代码
+        "moduleResolution": "node16",
         "target": "esnext", //目标代码类型
         "noImplicitAny": true, //在表达式和声明上有隐含的'any'类型时报错。
         "allowJs": true, //允许编译js文件
@@ -15,12 +16,11 @@
         "experimentalDecorators": true, //开启装饰器
         "removeComments": false,
         "esModuleInterop": true,
-        "baseUrl": ".",
-        "paths": {
-            "@/*": [
-                "src/*"
-            ]
-        },
+        "isolatedModules": true,
+        "types": [
+            "node",
+            "jest"
+        ],
         "lib": [
             "esnext",
             "dom",
