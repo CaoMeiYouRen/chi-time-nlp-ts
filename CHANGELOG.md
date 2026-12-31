@@ -1,5 +1,12 @@
 # chi-time-nlp-ts
 
+## [1.0.1](https://github.com/CaoMeiYouRen/chi-time-nlp-ts/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+
+### 🐛 Bug 修复
+
+* **deps:** 修复依赖安全告警 ([e6d097a](https://github.com/CaoMeiYouRen/chi-time-nlp-ts/commit/e6d097a))
+
 # 1.0.0 (2021-06-11)
 
 
